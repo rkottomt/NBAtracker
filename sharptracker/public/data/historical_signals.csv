@@ -1,0 +1,501 @@
+date,home_team,away_team,signal_type,book,opening_line,closing_line,public_bet_pct,public_money_pct,sharp_side,sharp_side_won,closing_line_value,result_margin
+2023-10-24,Atlanta Hawks,Phoenix Suns,STEAM,fanduel,-4.5,-6.5,76,49,home,1,1.1,1
+2023-10-24,Brooklyn Nets,Dallas Mavericks,MODERATE_SHARP,pointsbetus,7.5,6.0,77,47,home,0,-0.47,-9
+2023-10-25,Portland Trail Blazers,Sacramento Kings,MODERATE_SHARP,betrivers,2.0,3.0,61,81,away,1,1.02,-12
+2023-10-25,Toronto Raptors,Indiana Pacers,STEAM,draftkings,11.5,13.0,67,79,away,1,1.88,-20
+2023-10-26,New Orleans Pelicans,Dallas Mavericks,STRONG_SHARP,draftkings,9.5,7.5,57,40,home,0,-0.46,-12
+2023-10-26,Cleveland Cavaliers,Indiana Pacers,STEAM,fanduel,9.5,11.5,76,85,away,1,1.51,-18
+2023-10-26,Phoenix Suns,Denver Nuggets,MODERATE_SHARP,caesars,0.5,3.0,75,85,away,1,0.92,-25
+2023-10-27,Denver Nuggets,San Antonio Spurs,STRONG_SHARP,betmgm,1.0,1.5,73,85,away,1,1.25,-21
+2023-10-27,Memphis Grizzlies,Chicago Bulls,STEAM,fanduel,-4.0,-2.0,68,85,away,1,0.72,-5
+2023-10-28,Brooklyn Nets,Portland Trail Blazers,STRONG_SHARP,draftkings,-7.0,-9.0,68,39,home,1,1.03,15
+2023-10-28,Milwaukee Bucks,Detroit Pistons,STRONG_SHARP,betrivers,11.5,9.5,72,54,home,0,-0.82,-6
+2023-10-28,Memphis Grizzlies,Atlanta Hawks,STEAM,pointsbetus,-6.0,-8.0,64,34,home,1,0.68,12
+2023-10-29,Minnesota Timberwolves,Portland Trail Blazers,STRONG_SHARP,pointsbetus,-1.5,-1.0,66,85,away,1,0.76,-19
+2023-10-29,Brooklyn Nets,Phoenix Suns,RLM,draftkings,5.5,4.5,70,43,home,1,1.3,20
+2023-10-30,Dallas Mavericks,Washington Wizards,MODERATE_SHARP,betrivers,-2.0,0.5,75,85,away,1,1.28,-4
+2023-10-30,Denver Nuggets,Brooklyn Nets,STEAM,draftkings,7.0,5.5,55,43,home,0,-1.34,-2
+2023-10-30,Toronto Raptors,Houston Rockets,STRONG_SHARP,pointsbetus,-4.0,-2.0,61,85,away,1,2.08,-19
+2023-10-31,Denver Nuggets,Sacramento Kings,RLM,caesars,-5.5,-6.0,68,47,home,1,1.19,24
+2023-10-31,Boston Celtics,Orlando Magic,STRONG_SHARP,draftkings,1.0,3.0,58,75,away,1,1.32,-5
+2023-10-31,Los Angeles Lakers,Cleveland Cavaliers,STEAM,caesars,-4.0,-5.5,72,59,home,1,2.2,1
+2023-11-01,Washington Wizards,Portland Trail Blazers,MODERATE_SHARP,fanduel,1.5,3.0,67,78,away,1,0.3,-13
+2023-11-01,Detroit Pistons,Washington Wizards,RLM,betmgm,2.0,3.0,64,80,away,0,-0.25,24
+2023-11-02,Boston Celtics,New Orleans Pelicans,RLM,pointsbetus,5.0,4.5,71,59,home,0,-1.34,-8
+2023-11-02,Los Angeles Clippers,Charlotte Hornets,MODERATE_SHARP,pointsbetus,7.5,6.0,68,40,home,1,0.9,9
+2023-11-02,Dallas Mavericks,Orlando Magic,STEAM,fanduel,-3.5,-2.5,75,85,away,1,2.07,-3
+2023-11-03,Memphis Grizzlies,New York Knicks,STRONG_SHARP,draftkings,5.5,4.0,59,38,home,0,-0.65,-6
+2023-11-03,Memphis Grizzlies,San Antonio Spurs,STEAM,pointsbetus,9.0,7.0,72,53,home,0,0.52,-9
+2023-11-04,Utah Jazz,Charlotte Hornets,MODERATE_SHARP,betmgm,-2.5,-4.5,61,31,home,0,-0.92,-2
+2023-11-04,Brooklyn Nets,Oklahoma City Thunder,RLM,betmgm,-10.5,-11.5,59,29,home,0,-0.48,-23
+2023-11-05,Minnesota Timberwolves,Atlanta Hawks,STRONG_SHARP,draftkings,10.5,9.0,66,38,home,1,1.12,2
+2023-11-05,Golden State Warriors,Indiana Pacers,STRONG_SHARP,betmgm,-5.0,-7.0,66,39,home,0,-0.07,-5
+2023-11-05,Washington Wizards,Denver Nuggets,MODERATE_SHARP,fanduel,1.5,0.5,65,42,home,0,0.36,-9
+2023-11-06,Sacramento Kings,Philadelphia 76ers,STRONG_SHARP,caesars,-10.5,-9.5,69,85,away,1,1.81,-8
+2023-11-06,Denver Nuggets,Atlanta Hawks,MODERATE_SHARP,caesars,-1.0,1.0,79,85,away,1,1.27,-22
+2023-11-07,Atlanta Hawks,Charlotte Hornets,STEAM,fanduel,7.0,7.5,74,85,away,1,1.79,-14
+2023-11-07,New York Knicks,Milwaukee Bucks,STRONG_SHARP,caesars,6.5,5.5,77,54,home,1,2.06,18
+2023-11-07,Orlando Magic,Phoenix Suns,MODERATE_SHARP,betmgm,2.0,-0.5,65,36,home,1,1.91,24
+2023-11-08,Milwaukee Bucks,Golden State Warriors,RLM,betmgm,1.0,2.5,61,84,away,0,0.22,6
+2023-11-08,New York Knicks,New Orleans Pelicans,STEAM,caesars,6.0,5.0,61,38,home,0,-0.76,-15
+2023-11-08,Memphis Grizzlies,Orlando Magic,MODERATE_SHARP,pointsbetus,3.5,1.5,64,38,home,0,-1.29,-25
+2023-11-09,Orlando Magic,Golden State Warriors,MODERATE_SHARP,fanduel,-7.0,-7.5,70,41,home,0,-0.55,-21
+2023-11-09,New Orleans Pelicans,Dallas Mavericks,RLM,caesars,1.0,0.0,77,67,home,0,0.54,-25
+2023-11-10,Denver Nuggets,Cleveland Cavaliers,RLM,draftkings,6.0,3.5,58,34,home,1,1.18,17
+2023-11-10,Minnesota Timberwolves,New York Knicks,STEAM,caesars,8.0,10.0,72,85,away,0,-0.41,9
+2023-11-10,Portland Trail Blazers,Denver Nuggets,STEAM,pointsbetus,4.0,3.0,57,38,home,1,0.94,18
+2023-11-11,Chicago Bulls,Denver Nuggets,RLM,betrivers,-7.0,-7.5,68,48,home,1,1.09,7
+2023-11-11,San Antonio Spurs,Los Angeles Lakers,RLM,pointsbetus,10.5,8.5,79,51,home,1,0.31,12
+2023-11-12,Portland Trail Blazers,Los Angeles Clippers,RLM,pointsbetus,5.5,4.0,63,40,home,1,1.04,22
+2023-11-12,Orlando Magic,Sacramento Kings,RLM,betrivers,-6.5,-4.0,74,85,away,1,1.05,-19
+2023-11-12,Orlando Magic,Atlanta Hawks,STRONG_SHARP,betrivers,2.0,0.0,60,49,home,1,0.92,15
+2023-11-13,Houston Rockets,Portland Trail Blazers,RLM,betmgm,1.5,3.5,70,80,away,0,0.69,8
+2023-11-13,Oklahoma City Thunder,Brooklyn Nets,STRONG_SHARP,draftkings,-4.0,-6.0,74,60,home,1,1.2,4
+2023-11-13,New Orleans Pelicans,Dallas Mavericks,RLM,betrivers,-3.5,-2.5,74,85,away,0,-0.78,19
+2023-11-14,Washington Wizards,Golden State Warriors,RLM,caesars,11.0,10.5,77,47,home,1,1.62,10
+2023-11-14,Toronto Raptors,Orlando Magic,STRONG_SHARP,pointsbetus,-10.5,-9.0,76,85,away,1,1.53,-1
+2023-11-15,San Antonio Spurs,Miami Heat,STRONG_SHARP,caesars,0.0,2.0,68,83,away,0,-0.88,18
+2023-11-15,Portland Trail Blazers,Miami Heat,RLM,caesars,11.5,12.5,62,74,away,1,1.16,-25
+2023-11-15,Memphis Grizzlies,New Orleans Pelicans,RLM,betmgm,-11.0,-9.0,60,85,away,1,1.82,-11
+2023-11-16,Utah Jazz,New York Knicks,STEAM,pointsbetus,-11.5,-12.0,78,55,home,1,1.74,23
+2023-11-16,Miami Heat,Oklahoma City Thunder,RLM,caesars,-11.0,-12.0,67,50,home,1,1.4,16
+2023-11-16,Minnesota Timberwolves,Milwaukee Bucks,STEAM,caesars,6.0,7.0,69,85,away,1,0.74,-24
+2023-11-17,Houston Rockets,Charlotte Hornets,MODERATE_SHARP,fanduel,-5.0,-4.0,73,85,away,0,0.42,10
+2023-11-17,Denver Nuggets,Indiana Pacers,MODERATE_SHARP,betmgm,-11.5,-12.5,56,29,home,1,2.09,21
+2023-11-18,Charlotte Hornets,Toronto Raptors,STRONG_SHARP,pointsbetus,-2.5,-1.0,65,80,away,0,0.48,4
+2023-11-18,San Antonio Spurs,Brooklyn Nets,RLM,caesars,-9.5,-10.5,80,52,home,0,-0.93,-18
+2023-11-18,Portland Trail Blazers,Los Angeles Lakers,MODERATE_SHARP,pointsbetus,0.5,3.0,64,85,away,0,-0.07,20
+2023-11-19,Portland Trail Blazers,Dallas Mavericks,MODERATE_SHARP,betmgm,9.5,8.5,60,33,home,1,0.31,15
+2023-11-19,Philadelphia 76ers,New York Knicks,RLM,betmgm,-10.5,-11.5,64,40,home,1,0.74,9
+2023-11-20,Los Angeles Lakers,Charlotte Hornets,MODERATE_SHARP,betrivers,-7.0,-5.0,57,68,away,1,0.88,-24
+2023-11-20,San Antonio Spurs,New Orleans Pelicans,STEAM,caesars,-8.0,-6.0,77,85,away,0,-0.36,3
+2023-11-21,Utah Jazz,Los Angeles Lakers,STEAM,pointsbetus,-3.5,-4.0,76,48,home,0,0.26,-9
+2023-11-21,New Orleans Pelicans,Boston Celtics,MODERATE_SHARP,caesars,5.0,7.5,60,85,away,1,1.85,-3
+2023-11-22,Indiana Pacers,Los Angeles Lakers,STEAM,betmgm,9.5,7.5,65,42,home,0,0.67,-25
+2023-11-22,Minnesota Timberwolves,Boston Celtics,RLM,draftkings,-1.5,-0.5,79,85,away,0,-1.5,18
+2023-11-22,Memphis Grizzlies,Los Angeles Lakers,STRONG_SHARP,fanduel,5.0,6.5,70,85,away,1,0.4,-9
+2023-11-23,Washington Wizards,Golden State Warriors,RLM,betrivers,4.0,3.5,75,46,home,0,-0.79,-1
+2023-11-23,Minnesota Timberwolves,Los Angeles Lakers,STRONG_SHARP,fanduel,-8.0,-5.5,75,85,away,1,1.66,-17
+2023-11-24,Los Angeles Lakers,San Antonio Spurs,RLM,caesars,-4.0,-2.5,67,83,away,0,0.52,3
+2023-11-24,Detroit Pistons,Portland Trail Blazers,RLM,betmgm,4.5,6.5,64,83,away,0,0.02,5
+2023-11-24,Memphis Grizzlies,Minnesota Timberwolves,RLM,betmgm,-1.0,0.5,65,81,away,0,-0.62,25
+2023-11-25,Boston Celtics,Houston Rockets,RLM,betrivers,0.5,3.0,80,85,away,0,-1.41,17
+2023-11-25,New Orleans Pelicans,Houston Rockets,STRONG_SHARP,caesars,-8.5,-8.0,59,82,away,0,-1.33,9
+2023-11-25,Houston Rockets,New York Knicks,RLM,betrivers,-9.0,-7.0,72,85,away,0,0.54,16
+2023-11-26,New York Knicks,Brooklyn Nets,MODERATE_SHARP,betrivers,10.0,12.5,78,85,away,1,0.49,-21
+2023-11-26,Philadelphia 76ers,Toronto Raptors,STRONG_SHARP,caesars,-6.5,-4.0,56,76,away,0,-0.64,5
+2023-11-27,Milwaukee Bucks,Los Angeles Lakers,MODERATE_SHARP,fanduel,-6.0,-7.5,67,38,home,0,-0.16,-8
+2023-11-27,Memphis Grizzlies,Oklahoma City Thunder,STEAM,caesars,-3.5,-6.0,69,50,home,0,-0.48,-12
+2023-11-28,Oklahoma City Thunder,Los Angeles Lakers,STEAM,caesars,-2.0,-4.5,70,57,home,1,1.39,19
+2023-11-28,Golden State Warriors,Philadelphia 76ers,STEAM,draftkings,9.5,10.5,73,84,away,0,0.42,10
+2023-11-28,Portland Trail Blazers,Sacramento Kings,MODERATE_SHARP,pointsbetus,-0.5,-2.5,74,56,home,0,0.02,-5
+2023-11-29,Utah Jazz,Oklahoma City Thunder,STRONG_SHARP,betmgm,2.5,1.0,78,64,home,1,0.86,24
+2023-11-29,Los Angeles Lakers,Cleveland Cavaliers,MODERATE_SHARP,fanduel,5.5,7.0,63,78,away,1,1.87,-16
+2023-11-30,Phoenix Suns,Toronto Raptors,STEAM,draftkings,3.0,2.0,62,40,home,0,-0.66,-13
+2023-11-30,Atlanta Hawks,Detroit Pistons,STRONG_SHARP,caesars,0.0,1.5,75,85,away,1,0.74,-1
+2023-11-30,New York Knicks,Utah Jazz,STEAM,pointsbetus,-4.5,-6.5,69,50,home,0,-1.4,-2
+2023-12-01,Miami Heat,Charlotte Hornets,STRONG_SHARP,fanduel,5.5,4.0,66,39,home,1,1.71,5
+2023-12-01,Utah Jazz,Los Angeles Lakers,STRONG_SHARP,caesars,8.0,10.5,63,74,away,0,-0.48,8
+2023-12-01,Toronto Raptors,Indiana Pacers,STRONG_SHARP,betrivers,0.0,0.5,63,79,away,0,0.4,3
+2023-12-02,Oklahoma City Thunder,New York Knicks,STRONG_SHARP,draftkings,-1.0,-3.5,80,52,home,1,1.88,18
+2023-12-02,Dallas Mavericks,New Orleans Pelicans,MODERATE_SHARP,fanduel,-1.0,-3.0,74,64,home,1,2.17,5
+2023-12-03,Sacramento Kings,Cleveland Cavaliers,STRONG_SHARP,betrivers,-11.0,-11.5,80,63,home,0,-0.89,-5
+2023-12-03,Phoenix Suns,Los Angeles Lakers,STRONG_SHARP,betrivers,-9.5,-8.0,66,85,away,0,-0.99,20
+2023-12-03,Boston Celtics,Phoenix Suns,STEAM,caesars,9.0,8.5,70,48,home,1,0.51,23
+2023-12-04,Brooklyn Nets,Utah Jazz,STRONG_SHARP,betmgm,7.5,7.0,63,34,home,0,-0.75,-20
+2023-12-04,Milwaukee Bucks,Golden State Warriors,RLM,pointsbetus,7.5,8.0,77,85,away,0,0.27,24
+2023-12-04,Toronto Raptors,Dallas Mavericks,RLM,caesars,-4.5,-3.5,69,85,away,1,0.48,-14
+2023-12-05,Orlando Magic,Detroit Pistons,STEAM,fanduel,10.0,10.5,57,69,away,1,1.71,-12
+2023-12-05,Sacramento Kings,Chicago Bulls,STRONG_SHARP,pointsbetus,6.0,8.0,68,85,away,0,-0.53,24
+2023-12-05,Boston Celtics,Golden State Warriors,STEAM,betmgm,-8.5,-9.5,70,53,home,0,-0.22,-4
+2023-12-06,New Orleans Pelicans,Denver Nuggets,RLM,pointsbetus,8.0,6.5,76,58,home,1,0.82,25
+2023-12-06,Golden State Warriors,Washington Wizards,STEAM,betmgm,-11.5,-13.5,73,51,home,1,1.71,1
+2023-12-06,Brooklyn Nets,Phoenix Suns,MODERATE_SHARP,caesars,1.5,2.5,66,85,away,0,-0.19,3
+2023-12-07,Chicago Bulls,Cleveland Cavaliers,STRONG_SHARP,betrivers,-9.0,-7.5,68,85,away,0,-1.0,17
+2023-12-07,Charlotte Hornets,Indiana Pacers,RLM,draftkings,-2.5,-1.0,64,75,away,1,2.17,-2
+2023-12-08,Dallas Mavericks,Golden State Warriors,MODERATE_SHARP,fanduel,-3.5,-2.5,55,80,away,0,-0.63,23
+2023-12-08,Denver Nuggets,Milwaukee Bucks,STEAM,draftkings,1.0,-0.5,69,57,home,0,-0.18,-23
+2023-12-09,Golden State Warriors,Charlotte Hornets,RLM,draftkings,-1.5,-3.5,74,50,home,0,-1.3,-4
+2023-12-09,Denver Nuggets,Los Angeles Lakers,RLM,pointsbetus,-9.0,-7.0,78,85,away,1,1.78,-3
+2023-12-09,Milwaukee Bucks,Oklahoma City Thunder,STRONG_SHARP,pointsbetus,4.5,2.0,66,45,home,0,0.37,-8
+2023-12-10,Chicago Bulls,Detroit Pistons,MODERATE_SHARP,fanduel,7.5,5.5,75,63,home,1,1.77,16
+2023-12-10,Memphis Grizzlies,Portland Trail Blazers,RLM,betrivers,6.5,8.5,75,85,away,1,0.43,-15
+2023-12-11,Sacramento Kings,Detroit Pistons,STRONG_SHARP,betmgm,4.5,3.5,69,58,home,1,1.88,3
+2023-12-11,Oklahoma City Thunder,Toronto Raptors,STRONG_SHARP,pointsbetus,7.5,9.0,72,83,away,1,1.84,-21
+2023-12-11,Dallas Mavericks,Houston Rockets,RLM,pointsbetus,-7.0,-8.5,80,60,home,0,-0.01,-2
+2023-12-12,Philadelphia 76ers,Memphis Grizzlies,RLM,pointsbetus,5.0,4.0,64,42,home,1,0.94,20
+2023-12-12,Boston Celtics,Sacramento Kings,STEAM,draftkings,-1.0,-2.5,67,48,home,1,1.92,20
+2023-12-13,Houston Rockets,Brooklyn Nets,MODERATE_SHARP,betmgm,-2.0,-1.0,77,85,away,1,1.02,-11
+2023-12-13,San Antonio Spurs,Chicago Bulls,STRONG_SHARP,betrivers,9.5,11.0,55,76,away,1,2.11,-11
+2023-12-14,Dallas Mavericks,Denver Nuggets,MODERATE_SHARP,fanduel,-9.5,-7.5,58,84,away,0,0.53,2
+2023-12-14,Orlando Magic,Houston Rockets,MODERATE_SHARP,pointsbetus,0.5,-0.5,77,48,home,0,-0.49,-14
+2023-12-14,Indiana Pacers,Orlando Magic,MODERATE_SHARP,caesars,8.0,10.0,80,85,away,1,0.75,-16
+2023-12-15,Indiana Pacers,Orlando Magic,RLM,caesars,-2.5,-1.0,68,83,away,0,-1.18,9
+2023-12-15,Boston Celtics,Oklahoma City Thunder,RLM,betmgm,6.0,4.0,71,58,home,1,1.75,9
+2023-12-16,Utah Jazz,Milwaukee Bucks,MODERATE_SHARP,caesars,-9.0,-11.0,66,56,home,1,1.05,12
+2023-12-16,Denver Nuggets,Los Angeles Clippers,STRONG_SHARP,betmgm,-4.5,-5.5,58,28,home,1,0.58,2
+2023-12-16,Golden State Warriors,Washington Wizards,RLM,betrivers,-7.5,-6.0,55,67,away,1,0.71,-5
+2023-12-17,Charlotte Hornets,Portland Trail Blazers,STEAM,fanduel,-2.0,-2.5,68,38,home,0,-1.25,-16
+2023-12-17,New York Knicks,Minnesota Timberwolves,STRONG_SHARP,betrivers,4.5,2.5,64,41,home,1,0.97,19
+2023-12-17,Los Angeles Lakers,Cleveland Cavaliers,STRONG_SHARP,pointsbetus,0.0,-2.5,72,46,home,0,-1.45,-16
+2023-12-18,Oklahoma City Thunder,Los Angeles Clippers,STEAM,betmgm,-11.0,-9.0,66,83,away,0,0.27,24
+2023-12-18,Portland Trail Blazers,Houston Rockets,MODERATE_SHARP,draftkings,-0.5,1.5,60,84,away,0,-1.08,5
+2023-12-19,Philadelphia 76ers,Portland Trail Blazers,RLM,draftkings,-2.5,-3.0,61,50,home,1,0.89,13
+2023-12-19,San Antonio Spurs,Minnesota Timberwolves,RLM,betmgm,-10.5,-11.5,79,68,home,0,-1.21,-12
+2023-12-20,Utah Jazz,Los Angeles Clippers,RLM,caesars,-1.0,-2.5,70,49,home,0,0.34,-24
+2023-12-20,Los Angeles Lakers,Brooklyn Nets,RLM,pointsbetus,-6.0,-5.0,57,77,away,0,-0.11,14
+2023-12-20,Cleveland Cavaliers,Philadelphia 76ers,RLM,betmgm,2.5,0.5,66,37,home,0,0.75,-2
+2023-12-21,Orlando Magic,Oklahoma City Thunder,RLM,betmgm,4.5,2.0,59,30,home,0,-1.21,-8
+2023-12-21,Portland Trail Blazers,Oklahoma City Thunder,STEAM,betmgm,0.5,-1.0,76,52,home,0,0.26,-19
+2023-12-22,Milwaukee Bucks,Indiana Pacers,RLM,betmgm,9.0,10.0,58,68,away,0,-0.61,18
+2023-12-22,Charlotte Hornets,Detroit Pistons,STEAM,betrivers,2.5,0.0,64,39,home,1,0.56,3
+2023-12-23,Cleveland Cavaliers,Utah Jazz,RLM,draftkings,10.0,12.0,77,85,away,1,0.85,-10
+2023-12-23,Toronto Raptors,Cleveland Cavaliers,MODERATE_SHARP,betmgm,4.5,4.0,61,47,home,1,1.24,12
+2023-12-23,Minnesota Timberwolves,New Orleans Pelicans,STEAM,caesars,6.0,4.5,57,45,home,1,2.2,24
+2023-12-24,Milwaukee Bucks,Los Angeles Lakers,RLM,pointsbetus,-9.5,-12.0,75,63,home,1,1.59,12
+2023-12-24,Chicago Bulls,Utah Jazz,MODERATE_SHARP,fanduel,2.0,0.0,71,57,home,1,0.61,23
+2023-12-24,Denver Nuggets,Indiana Pacers,STEAM,draftkings,-3.5,-5.5,72,54,home,1,0.88,18
+2023-12-25,Milwaukee Bucks,Oklahoma City Thunder,MODERATE_SHARP,pointsbetus,7.0,6.0,74,45,home,1,2.06,2
+2023-12-25,San Antonio Spurs,Toronto Raptors,STRONG_SHARP,draftkings,-10.5,-8.5,79,85,away,1,1.51,-16
+2023-12-26,Oklahoma City Thunder,Golden State Warriors,RLM,fanduel,10.0,11.0,57,68,away,1,1.09,-15
+2023-12-26,Dallas Mavericks,Houston Rockets,MODERATE_SHARP,betmgm,11.0,13.0,66,85,away,1,1.0,-18
+2023-12-26,Charlotte Hornets,Houston Rockets,MODERATE_SHARP,caesars,-8.0,-6.5,59,72,away,1,2.1,-20
+2023-12-27,Denver Nuggets,Toronto Raptors,MODERATE_SHARP,betmgm,6.5,7.5,60,85,away,0,0.52,16
+2023-12-27,Atlanta Hawks,Brooklyn Nets,RLM,pointsbetus,3.0,2.0,66,55,home,1,1.24,21
+2023-12-27,Orlando Magic,Miami Heat,STEAM,pointsbetus,-11.5,-13.0,63,42,home,0,-0.58,-19
+2023-12-28,Indiana Pacers,Minnesota Timberwolves,STEAM,draftkings,0.5,2.5,63,85,away,0,0.74,13
+2023-12-28,Indiana Pacers,Sacramento Kings,STEAM,pointsbetus,0.0,-1.0,71,49,home,1,0.39,5
+2023-12-29,Sacramento Kings,Miami Heat,RLM,fanduel,7.5,6.5,74,54,home,1,2.18,24
+2023-12-29,San Antonio Spurs,Golden State Warriors,STEAM,pointsbetus,4.5,6.5,64,85,away,0,0.05,14
+2023-12-29,New Orleans Pelicans,Golden State Warriors,STRONG_SHARP,pointsbetus,3.5,6.0,80,85,away,0,-0.16,6
+2023-12-30,Chicago Bulls,San Antonio Spurs,MODERATE_SHARP,draftkings,6.5,5.5,69,49,home,1,1.08,7
+2023-12-30,Los Angeles Lakers,Milwaukee Bucks,RLM,betrivers,11.5,9.5,71,55,home,1,2.2,16
+2023-12-30,Milwaukee Bucks,Los Angeles Clippers,STEAM,fanduel,3.0,4.5,76,85,away,0,-0.39,8
+2023-12-31,Minnesota Timberwolves,Golden State Warriors,MODERATE_SHARP,betmgm,-2.5,-4.5,70,50,home,1,1.36,24
+2023-12-31,Detroit Pistons,Golden State Warriors,STRONG_SHARP,pointsbetus,10.0,12.5,67,85,away,0,-0.83,10
+2023-12-31,Philadelphia 76ers,Brooklyn Nets,STEAM,caesars,9.0,11.0,61,77,away,0,-0.21,9
+2024-01-01,Charlotte Hornets,New York Knicks,MODERATE_SHARP,fanduel,-10.0,-12.0,56,43,home,1,1.66,4
+2024-01-01,Orlando Magic,Portland Trail Blazers,MODERATE_SHARP,draftkings,6.0,4.5,70,45,home,0,-0.84,-10
+2024-01-02,Washington Wizards,Portland Trail Blazers,STRONG_SHARP,betrivers,6.5,5.0,78,67,home,0,0.53,-6
+2024-01-02,Washington Wizards,Boston Celtics,RLM,caesars,-6.0,-3.5,55,74,away,1,0.5,-11
+2024-01-03,Memphis Grizzlies,Oklahoma City Thunder,RLM,fanduel,4.5,5.5,80,85,away,1,1.69,-21
+2024-01-03,Detroit Pistons,Philadelphia 76ers,MODERATE_SHARP,draftkings,-1.0,0.5,79,85,away,1,1.93,-13
+2024-01-03,San Antonio Spurs,Los Angeles Lakers,STEAM,draftkings,1.0,0.0,59,34,home,1,0.77,9
+2024-01-04,Denver Nuggets,Memphis Grizzlies,STEAM,betmgm,-2.0,-3.0,66,49,home,1,0.52,10
+2024-01-04,Cleveland Cavaliers,Los Angeles Clippers,STEAM,betrivers,-8.0,-7.0,62,79,away,0,-0.45,20
+2024-01-04,Indiana Pacers,Los Angeles Lakers,RLM,pointsbetus,9.5,7.5,76,47,home,0,-0.47,-23
+2024-01-05,Brooklyn Nets,Washington Wizards,STRONG_SHARP,draftkings,6.0,4.5,59,44,home,1,1.29,4
+2024-01-05,Orlando Magic,Dallas Mavericks,RLM,draftkings,4.5,6.5,69,83,away,1,1.17,-2
+2024-01-05,Minnesota Timberwolves,Memphis Grizzlies,STEAM,betrivers,-11.0,-10.0,55,71,away,0,-0.71,3
+2024-01-06,Washington Wizards,Utah Jazz,STRONG_SHARP,caesars,-10.5,-9.0,79,85,away,0,-0.01,14
+2024-01-06,Indiana Pacers,Utah Jazz,RLM,caesars,0.5,1.0,76,85,away,1,1.93,-4
+2024-01-07,Minnesota Timberwolves,Los Angeles Clippers,MODERATE_SHARP,betrivers,-4.5,-6.5,64,40,home,0,-0.28,-8
+2024-01-07,Denver Nuggets,Memphis Grizzlies,STEAM,fanduel,-3.0,-5.5,78,65,home,1,1.55,20
+2024-01-08,Denver Nuggets,Dallas Mavericks,STRONG_SHARP,draftkings,7.5,6.0,76,65,home,1,0.38,15
+2024-01-08,Denver Nuggets,Minnesota Timberwolves,MODERATE_SHARP,draftkings,-7.5,-6.5,78,85,away,1,1.44,-22
+2024-01-09,Denver Nuggets,Golden State Warriors,MODERATE_SHARP,betrivers,5.0,3.5,63,52,home,1,1.42,24
+2024-01-09,Washington Wizards,Cleveland Cavaliers,RLM,pointsbetus,4.0,1.5,75,53,home,0,-0.54,-5
+2024-01-09,Golden State Warriors,Los Angeles Clippers,MODERATE_SHARP,pointsbetus,3.5,1.5,64,50,home,0,-0.21,-14
+2024-01-10,Los Angeles Clippers,Denver Nuggets,STEAM,fanduel,-1.0,-3.5,66,54,home,1,1.88,2
+2024-01-10,Detroit Pistons,Los Angeles Clippers,STRONG_SHARP,draftkings,-5.5,-7.0,65,46,home,0,0.66,-24
+2024-01-11,Phoenix Suns,Portland Trail Blazers,RLM,fanduel,10.5,9.0,62,35,home,1,0.84,15
+2024-01-11,Minnesota Timberwolves,Oklahoma City Thunder,STEAM,betmgm,-3.5,-2.0,70,85,away,1,2.16,-16
+2024-01-12,Washington Wizards,Dallas Mavericks,STEAM,betmgm,1.5,0.0,62,48,home,1,1.35,19
+2024-01-12,New Orleans Pelicans,Phoenix Suns,RLM,betmgm,-7.0,-8.0,67,39,home,0,0.01,-22
+2024-01-12,Houston Rockets,Detroit Pistons,RLM,betrivers,9.0,10.5,78,85,away,1,1.67,-16
+2024-01-13,Washington Wizards,Utah Jazz,STRONG_SHARP,pointsbetus,-10.5,-13.0,76,65,home,0,0.44,-8
+2024-01-13,Brooklyn Nets,Philadelphia 76ers,MODERATE_SHARP,draftkings,-5.0,-4.0,74,85,away,0,-0.39,16
+2024-01-14,Atlanta Hawks,Minnesota Timberwolves,RLM,draftkings,-11.0,-9.5,64,74,away,1,1.63,-14
+2024-01-14,Sacramento Kings,Washington Wizards,MODERATE_SHARP,draftkings,-8.5,-9.5,74,48,home,1,0.97,13
+2024-01-15,Indiana Pacers,Los Angeles Clippers,RLM,pointsbetus,-4.0,-5.0,57,27,home,0,-1.43,-13
+2024-01-15,Los Angeles Clippers,Minnesota Timberwolves,RLM,draftkings,8.5,6.5,57,32,home,0,-0.74,-4
+2024-01-16,Denver Nuggets,Dallas Mavericks,RLM,betmgm,-10.5,-12.5,63,36,home,1,0.36,11
+2024-01-16,Atlanta Hawks,Dallas Mavericks,MODERATE_SHARP,betrivers,1.0,0.0,73,56,home,1,1.91,22
+2024-01-17,Los Angeles Clippers,Portland Trail Blazers,MODERATE_SHARP,betrivers,11.5,10.0,66,55,home,1,0.74,3
+2024-01-17,Houston Rockets,New York Knicks,RLM,betmgm,-11.0,-9.0,69,85,away,1,1.35,-13
+2024-01-17,Los Angeles Lakers,Cleveland Cavaliers,RLM,draftkings,8.0,10.0,77,85,away,1,0.59,-23
+2024-01-18,Phoenix Suns,Los Angeles Clippers,STEAM,betmgm,-8.5,-9.0,64,40,home,1,0.81,5
+2024-01-18,Brooklyn Nets,Cleveland Cavaliers,RLM,caesars,6.0,6.5,57,78,away,1,1.43,-11
+2024-01-19,Atlanta Hawks,Golden State Warriors,RLM,caesars,-9.0,-10.5,60,38,home,1,0.81,9
+2024-01-19,Miami Heat,Chicago Bulls,STRONG_SHARP,fanduel,2.0,3.5,70,82,away,1,2.09,-24
+2024-01-19,Oklahoma City Thunder,Miami Heat,MODERATE_SHARP,caesars,-8.5,-9.5,67,47,home,0,0.48,-15
+2024-01-20,Los Angeles Lakers,San Antonio Spurs,MODERATE_SHARP,betmgm,-1.5,-3.0,60,38,home,0,0.1,-16
+2024-01-20,New Orleans Pelicans,Sacramento Kings,MODERATE_SHARP,betmgm,0.5,2.5,67,85,away,1,1.37,-19
+2024-01-20,Minnesota Timberwolves,Cleveland Cavaliers,STRONG_SHARP,betrivers,3.0,1.5,64,52,home,0,-0.56,-16
+2024-01-21,Oklahoma City Thunder,Golden State Warriors,MODERATE_SHARP,betmgm,9.5,7.5,80,58,home,1,2.18,16
+2024-01-21,New Orleans Pelicans,Los Angeles Clippers,RLM,pointsbetus,-10.5,-8.5,80,85,away,0,-1.25,8
+2024-01-22,Cleveland Cavaliers,Oklahoma City Thunder,STRONG_SHARP,pointsbetus,9.0,11.5,65,85,away,1,0.49,-8
+2024-01-22,Milwaukee Bucks,Phoenix Suns,MODERATE_SHARP,caesars,0.0,1.5,76,85,away,0,0.79,16
+2024-01-22,Charlotte Hornets,Golden State Warriors,RLM,draftkings,-8.0,-9.0,65,41,home,0,-0.7,-4
+2024-01-23,Phoenix Suns,Philadelphia 76ers,RLM,betmgm,-9.5,-9.0,77,85,away,1,0.95,-4
+2024-01-23,Orlando Magic,Sacramento Kings,MODERATE_SHARP,betrivers,-4.0,-5.5,65,38,home,1,1.18,13
+2024-01-23,Oklahoma City Thunder,Cleveland Cavaliers,MODERATE_SHARP,betrivers,9.5,11.0,78,85,away,0,-0.51,1
+2024-01-24,Dallas Mavericks,Detroit Pistons,STRONG_SHARP,pointsbetus,-8.5,-9.5,61,37,home,1,1.57,16
+2024-01-24,Milwaukee Bucks,Oklahoma City Thunder,STEAM,pointsbetus,0.5,2.0,66,85,away,0,0.37,23
+2024-01-25,Washington Wizards,New York Knicks,STRONG_SHARP,betrivers,-7.5,-7.0,64,77,away,1,1.62,-17
+2024-01-25,Los Angeles Clippers,Los Angeles Lakers,MODERATE_SHARP,pointsbetus,0.5,1.5,75,85,away,0,0.8,18
+2024-01-25,Cleveland Cavaliers,Miami Heat,STEAM,fanduel,-6.0,-4.0,74,85,away,0,-0.39,7
+2024-01-26,Minnesota Timberwolves,Milwaukee Bucks,RLM,caesars,10.0,11.5,69,85,away,1,1.37,-25
+2024-01-26,Denver Nuggets,Golden State Warriors,STRONG_SHARP,betmgm,-4.5,-3.5,69,85,away,0,-0.24,4
+2024-01-26,New Orleans Pelicans,Charlotte Hornets,STEAM,pointsbetus,0.0,-2.0,69,42,home,1,1.11,24
+2024-01-27,Golden State Warriors,Toronto Raptors,STRONG_SHARP,caesars,-3.5,-1.5,57,81,away,0,0.37,7
+2024-01-27,Sacramento Kings,Phoenix Suns,STEAM,betrivers,8.0,9.0,59,75,away,0,-0.19,18
+2024-01-28,New York Knicks,Minnesota Timberwolves,MODERATE_SHARP,betmgm,11.0,12.0,63,85,away,0,-1.28,25
+2024-01-28,Sacramento Kings,Los Angeles Lakers,STRONG_SHARP,betmgm,9.0,7.0,59,42,home,1,0.91,8
+2024-01-28,Portland Trail Blazers,San Antonio Spurs,RLM,caesars,-7.0,-5.0,67,85,away,1,1.81,-25
+2024-01-29,Los Angeles Clippers,Milwaukee Bucks,STEAM,betrivers,0.0,2.5,65,85,away,1,1.77,-24
+2024-01-29,Brooklyn Nets,Phoenix Suns,RLM,betrivers,9.5,11.5,80,85,away,1,2.14,-7
+2024-01-30,Detroit Pistons,Houston Rockets,STEAM,betmgm,6.0,4.5,70,50,home,0,-1.39,-21
+2024-01-30,Sacramento Kings,San Antonio Spurs,RLM,draftkings,-8.0,-9.5,55,32,home,1,1.61,5
+2024-01-30,Utah Jazz,Oklahoma City Thunder,STEAM,fanduel,-3.0,-5.0,63,51,home,1,2.02,6
+2024-01-31,Los Angeles Clippers,Oklahoma City Thunder,STEAM,betrivers,10.5,9.0,57,44,home,1,1.21,5
+2024-01-31,New Orleans Pelicans,Denver Nuggets,RLM,draftkings,-11.5,-9.5,68,82,away,1,0.73,-3
+2024-02-01,Charlotte Hornets,Houston Rockets,STEAM,betmgm,-7.5,-5.5,79,85,away,0,-1.34,19
+2024-02-01,Atlanta Hawks,New York Knicks,MODERATE_SHARP,caesars,-0.5,-2.5,59,36,home,0,-1.0,-4
+2024-02-02,Portland Trail Blazers,Charlotte Hornets,RLM,betmgm,2.0,4.0,62,80,away,0,-0.12,24
+2024-02-02,New York Knicks,Golden State Warriors,STRONG_SHARP,betrivers,-2.0,-3.5,71,55,home,0,-1.37,-8
+2024-02-03,Los Angeles Clippers,Charlotte Hornets,MODERATE_SHARP,caesars,8.5,7.0,55,34,home,0,0.48,-19
+2024-02-03,Los Angeles Lakers,Indiana Pacers,MODERATE_SHARP,caesars,-9.5,-11.0,55,37,home,1,2.05,13
+2024-02-03,Milwaukee Bucks,Golden State Warriors,RLM,caesars,10.5,11.0,72,85,away,0,-0.79,17
+2024-02-04,Sacramento Kings,Chicago Bulls,STEAM,caesars,7.0,6.0,68,51,home,1,0.46,14
+2024-02-04,Charlotte Hornets,Memphis Grizzlies,STRONG_SHARP,betmgm,9.5,9.0,77,63,home,0,0.69,-17
+2024-02-05,Cleveland Cavaliers,Indiana Pacers,MODERATE_SHARP,betrivers,-3.0,-5.0,55,35,home,0,-1.35,-23
+2024-02-05,New Orleans Pelicans,Oklahoma City Thunder,STRONG_SHARP,caesars,3.0,3.5,73,85,away,1,0.78,-4
+2024-02-05,Utah Jazz,New Orleans Pelicans,STRONG_SHARP,fanduel,4.5,4.0,55,38,home,1,0.99,5
+2024-02-06,Washington Wizards,Toronto Raptors,STRONG_SHARP,pointsbetus,11.0,12.0,62,85,away,0,0.4,19
+2024-02-06,Indiana Pacers,Charlotte Hornets,STRONG_SHARP,fanduel,-4.5,-7.0,57,33,home,0,-0.79,-3
+2024-02-07,Atlanta Hawks,Indiana Pacers,MODERATE_SHARP,betmgm,6.5,8.5,62,85,away,1,2.15,-25
+2024-02-07,Portland Trail Blazers,Dallas Mavericks,MODERATE_SHARP,fanduel,-11.5,-11.0,72,85,away,0,-1.48,11
+2024-02-07,Atlanta Hawks,Portland Trail Blazers,RLM,betrivers,11.5,12.0,71,85,away,1,2.13,-5
+2024-02-08,Brooklyn Nets,Boston Celtics,MODERATE_SHARP,pointsbetus,1.5,3.0,78,85,away,0,-0.03,13
+2024-02-08,Brooklyn Nets,New Orleans Pelicans,STRONG_SHARP,caesars,9.5,8.5,63,43,home,0,0.41,-11
+2024-02-08,Houston Rockets,Memphis Grizzlies,STEAM,fanduel,-9.5,-10.5,79,51,home,1,0.5,15
+2024-02-09,Houston Rockets,Los Angeles Lakers,STRONG_SHARP,pointsbetus,-0.5,-2.0,69,51,home,0,0.36,-10
+2024-02-09,San Antonio Spurs,Philadelphia 76ers,STRONG_SHARP,fanduel,-1.5,-2.0,62,41,home,1,0.39,10
+2024-02-09,Detroit Pistons,San Antonio Spurs,MODERATE_SHARP,draftkings,1.0,2.5,72,85,away,1,0.49,-5
+2024-02-10,Atlanta Hawks,Boston Celtics,MODERATE_SHARP,fanduel,-5.5,-4.5,75,85,away,1,1.41,-3
+2024-02-10,Atlanta Hawks,Brooklyn Nets,MODERATE_SHARP,betrivers,2.5,2.0,80,60,home,1,2.09,2
+2024-02-11,Washington Wizards,New Orleans Pelicans,RLM,betrivers,1.0,1.5,76,85,away,1,0.71,-6
+2024-02-11,Detroit Pistons,Memphis Grizzlies,MODERATE_SHARP,draftkings,8.0,6.0,70,47,home,0,-1.3,-13
+2024-02-12,Los Angeles Lakers,Dallas Mavericks,MODERATE_SHARP,betrivers,5.5,3.0,80,59,home,1,1.78,12
+2024-02-12,Washington Wizards,New Orleans Pelicans,STEAM,caesars,-3.0,-3.5,74,57,home,1,1.84,9
+2024-02-13,Sacramento Kings,Miami Heat,STEAM,pointsbetus,-4.5,-5.0,76,59,home,1,1.85,24
+2024-02-13,Boston Celtics,Portland Trail Blazers,MODERATE_SHARP,pointsbetus,0.5,3.0,60,75,away,1,0.9,-24
+2024-02-14,Washington Wizards,New Orleans Pelicans,STRONG_SHARP,betrivers,10.5,13.0,73,85,away,1,0.66,-16
+2024-02-14,Minnesota Timberwolves,Golden State Warriors,MODERATE_SHARP,caesars,-10.5,-11.0,74,57,home,1,1.21,11
+2024-02-14,Washington Wizards,New York Knicks,MODERATE_SHARP,fanduel,-1.0,-3.5,65,54,home,1,1.41,5
+2024-02-15,Toronto Raptors,Milwaukee Bucks,STEAM,draftkings,0.0,1.5,65,84,away,1,2.15,-24
+2024-02-15,Los Angeles Lakers,Sacramento Kings,RLM,betrivers,-1.5,-3.5,72,43,home,0,-0.15,-6
+2024-02-16,Golden State Warriors,Phoenix Suns,STEAM,fanduel,-6.0,-8.5,73,51,home,0,-0.19,-6
+2024-02-16,New York Knicks,Houston Rockets,MODERATE_SHARP,betrivers,6.5,4.0,59,39,home,0,0.76,-6
+2024-02-16,Oklahoma City Thunder,Utah Jazz,STRONG_SHARP,betrivers,9.5,11.0,63,79,away,1,0.43,-9
+2024-02-17,Phoenix Suns,Atlanta Hawks,STRONG_SHARP,caesars,2.5,5.0,68,85,away,0,-0.64,16
+2024-02-17,Sacramento Kings,Toronto Raptors,MODERATE_SHARP,fanduel,2.5,0.5,56,37,home,1,0.8,4
+2024-02-18,Houston Rockets,Cleveland Cavaliers,RLM,fanduel,11.5,10.0,57,37,home,0,-0.39,-1
+2024-02-18,Los Angeles Lakers,Oklahoma City Thunder,MODERATE_SHARP,pointsbetus,2.0,1.5,65,49,home,0,-0.23,-24
+2024-02-19,Orlando Magic,Golden State Warriors,STEAM,fanduel,-8.5,-10.0,72,47,home,1,0.99,14
+2024-02-19,Brooklyn Nets,Golden State Warriors,RLM,fanduel,-8.5,-9.5,75,56,home,0,-1.23,-13
+2024-02-19,Miami Heat,Utah Jazz,STEAM,draftkings,9.0,10.0,67,85,away,1,0.38,-15
+2024-02-20,Detroit Pistons,Denver Nuggets,STEAM,pointsbetus,-10.0,-12.0,76,63,home,1,0.95,18
+2024-02-20,Los Angeles Lakers,Portland Trail Blazers,MODERATE_SHARP,pointsbetus,-10.0,-8.0,68,85,away,0,-0.18,8
+2024-02-20,Miami Heat,Golden State Warriors,STRONG_SHARP,caesars,11.0,9.5,71,43,home,0,-1.22,-25
+2024-02-21,Cleveland Cavaliers,Dallas Mavericks,MODERATE_SHARP,fanduel,-10.5,-10.0,76,85,away,1,1.86,-5
+2024-02-21,San Antonio Spurs,New York Knicks,STEAM,betmgm,11.5,11.0,72,50,home,1,1.93,17
+2024-02-21,Memphis Grizzlies,Washington Wizards,STRONG_SHARP,betrivers,8.0,8.5,59,73,away,1,1.41,-4
+2024-02-22,New Orleans Pelicans,Portland Trail Blazers,STRONG_SHARP,betmgm,5.5,8.0,63,85,away,0,-0.41,6
+2024-02-22,Detroit Pistons,Los Angeles Clippers,MODERATE_SHARP,pointsbetus,7.5,8.0,65,82,away,1,1.2,-9
+2024-02-23,Atlanta Hawks,Houston Rockets,STEAM,betmgm,-3.0,-1.0,76,85,away,0,-0.81,24
+2024-02-23,Memphis Grizzlies,Portland Trail Blazers,STEAM,betmgm,11.5,13.0,57,73,away,1,2.04,-14
+2024-02-23,Phoenix Suns,Miami Heat,STEAM,draftkings,4.5,4.0,77,51,home,1,1.78,17
+2024-02-24,Cleveland Cavaliers,Dallas Mavericks,MODERATE_SHARP,draftkings,-4.0,-5.5,66,50,home,1,1.86,17
+2024-02-24,Los Angeles Clippers,Oklahoma City Thunder,STRONG_SHARP,betrivers,-11.0,-12.0,74,50,home,1,1.95,19
+2024-02-25,Indiana Pacers,Cleveland Cavaliers,STEAM,betrivers,10.5,9.5,67,56,home,1,1.39,7
+2024-02-25,Toronto Raptors,Denver Nuggets,MODERATE_SHARP,betrivers,-5.0,-3.0,71,81,away,0,0.07,16
+2024-02-25,Washington Wizards,Chicago Bulls,MODERATE_SHARP,pointsbetus,-11.5,-12.5,80,61,home,0,-0.87,-13
+2024-02-26,Memphis Grizzlies,Detroit Pistons,MODERATE_SHARP,caesars,-2.0,-0.5,55,81,away,0,0.43,18
+2024-02-26,Oklahoma City Thunder,New York Knicks,STEAM,betmgm,10.0,8.5,65,47,home,0,-0.9,-23
+2024-02-26,Utah Jazz,Oklahoma City Thunder,STEAM,fanduel,-7.0,-9.5,80,51,home,1,0.91,5
+2024-02-27,Oklahoma City Thunder,Miami Heat,STEAM,betmgm,1.5,3.0,56,84,away,0,-1.06,24
+2024-02-27,Philadelphia 76ers,Denver Nuggets,RLM,betrivers,-0.5,1.5,76,85,away,1,0.49,-5
+2024-02-28,Phoenix Suns,Sacramento Kings,MODERATE_SHARP,betrivers,-1.0,-2.0,62,43,home,1,1.99,12
+2024-02-28,Detroit Pistons,New Orleans Pelicans,STEAM,caesars,-8.0,-7.5,75,85,away,0,-0.41,7
+2024-02-28,Milwaukee Bucks,Charlotte Hornets,RLM,pointsbetus,-2.0,-1.5,59,73,away,0,0.77,15
+2024-02-29,Houston Rockets,Toronto Raptors,MODERATE_SHARP,draftkings,4.0,6.0,60,80,away,0,-0.87,25
+2024-02-29,Portland Trail Blazers,Cleveland Cavaliers,MODERATE_SHARP,caesars,-9.0,-10.5,75,52,home,1,2.13,13
+2024-03-01,Boston Celtics,Minnesota Timberwolves,MODERATE_SHARP,betrivers,0.0,-2.5,79,53,home,1,1.59,21
+2024-03-01,Phoenix Suns,Denver Nuggets,MODERATE_SHARP,betrivers,-0.5,0.5,67,85,away,0,0.39,10
+2024-03-02,Memphis Grizzlies,Phoenix Suns,STEAM,caesars,10.0,9.0,70,49,home,0,0.59,-13
+2024-03-02,Atlanta Hawks,Denver Nuggets,MODERATE_SHARP,betrivers,-7.5,-9.5,73,47,home,1,1.0,21
+2024-03-02,Sacramento Kings,Boston Celtics,RLM,betrivers,-3.5,-5.0,56,43,home,0,0.09,-14
+2024-03-03,Los Angeles Clippers,Charlotte Hornets,STEAM,caesars,10.5,9.5,76,46,home,1,1.1,4
+2024-03-03,Orlando Magic,Milwaukee Bucks,STEAM,pointsbetus,7.5,6.0,58,32,home,0,-1.24,-4
+2024-03-03,Miami Heat,Dallas Mavericks,MODERATE_SHARP,betmgm,5.0,4.0,68,49,home,1,1.34,7
+2024-03-04,Houston Rockets,Denver Nuggets,STRONG_SHARP,draftkings,9.5,7.0,73,48,home,1,0.47,17
+2024-03-04,Brooklyn Nets,Phoenix Suns,STRONG_SHARP,betmgm,9.0,7.5,64,46,home,1,0.49,6
+2024-03-04,Toronto Raptors,Boston Celtics,STEAM,betmgm,10.0,11.5,58,71,away,0,-1.48,5
+2024-03-05,Houston Rockets,Indiana Pacers,RLM,pointsbetus,-3.0,-4.0,65,50,home,1,1.06,15
+2024-03-05,Detroit Pistons,San Antonio Spurs,RLM,betrivers,3.5,5.5,80,85,away,1,1.62,-2
+2024-03-06,Charlotte Hornets,Los Angeles Lakers,RLM,pointsbetus,10.0,11.0,67,85,away,0,0.52,24
+2024-03-06,Utah Jazz,Chicago Bulls,RLM,caesars,-8.0,-6.5,57,75,away,0,0.5,17
+2024-03-07,Orlando Magic,Toronto Raptors,STEAM,pointsbetus,5.0,3.5,78,61,home,1,1.56,21
+2024-03-07,Los Angeles Clippers,Chicago Bulls,STRONG_SHARP,draftkings,9.0,7.5,70,45,home,0,-0.37,-8
+2024-03-08,Detroit Pistons,Boston Celtics,MODERATE_SHARP,pointsbetus,9.0,10.5,62,74,away,1,1.82,-15
+2024-03-08,Brooklyn Nets,Toronto Raptors,RLM,caesars,-1.5,-4.0,78,48,home,1,1.07,2
+2024-03-08,Minnesota Timberwolves,Atlanta Hawks,STRONG_SHARP,pointsbetus,8.0,10.5,72,85,away,0,-0.72,2
+2024-03-09,Toronto Raptors,Memphis Grizzlies,STEAM,pointsbetus,8.0,10.0,66,85,away,1,1.74,-8
+2024-03-09,Atlanta Hawks,Houston Rockets,STEAM,betrivers,-2.5,-0.5,56,71,away,1,1.86,-24
+2024-03-10,Charlotte Hornets,Detroit Pistons,MODERATE_SHARP,fanduel,-8.0,-7.0,80,85,away,0,-0.55,21
+2024-03-10,San Antonio Spurs,Orlando Magic,STRONG_SHARP,caesars,3.0,0.5,55,29,home,0,-0.5,-19
+2024-03-10,Miami Heat,Washington Wizards,MODERATE_SHARP,betrivers,7.0,5.0,59,46,home,1,1.44,11
+2024-03-11,Los Angeles Lakers,New York Knicks,MODERATE_SHARP,betmgm,1.0,3.5,69,83,away,1,1.44,-24
+2024-03-11,Milwaukee Bucks,Golden State Warriors,STEAM,betrivers,6.0,5.0,74,55,home,0,-1.19,-23
+2024-03-11,Oklahoma City Thunder,Cleveland Cavaliers,STEAM,betrivers,-8.0,-6.5,73,85,away,0,0.05,18
+2024-03-12,Utah Jazz,Toronto Raptors,RLM,draftkings,5.0,4.5,59,48,home,0,0.23,-6
+2024-03-12,Golden State Warriors,Orlando Magic,STEAM,fanduel,-10.0,-9.0,72,83,away,1,1.16,-20
+2024-03-12,Toronto Raptors,Orlando Magic,MODERATE_SHARP,betrivers,9.0,10.0,80,85,away,0,-0.62,14
+2024-03-13,Minnesota Timberwolves,Boston Celtics,STRONG_SHARP,betrivers,-3.5,-5.0,79,55,home,0,0.12,-21
+2024-03-13,Indiana Pacers,Portland Trail Blazers,MODERATE_SHARP,betrivers,-5.5,-4.0,76,85,away,1,0.63,-17
+2024-03-13,Charlotte Hornets,Los Angeles Clippers,STRONG_SHARP,caesars,-3.0,-2.0,73,85,away,1,1.19,-5
+2024-03-14,Chicago Bulls,Washington Wizards,STEAM,pointsbetus,-10.0,-8.5,73,85,away,1,1.79,-11
+2024-03-14,Milwaukee Bucks,Denver Nuggets,MODERATE_SHARP,pointsbetus,-9.5,-11.0,72,50,home,1,0.72,7
+2024-03-15,Houston Rockets,Indiana Pacers,STEAM,fanduel,8.0,10.5,79,85,away,1,1.57,-15
+2024-03-15,Denver Nuggets,Utah Jazz,MODERATE_SHARP,draftkings,10.0,11.5,80,85,away,1,1.33,-10
+2024-03-15,Atlanta Hawks,Washington Wizards,STEAM,pointsbetus,4.5,6.0,64,85,away,1,1.28,-4
+2024-03-16,Portland Trail Blazers,Minnesota Timberwolves,STRONG_SHARP,betrivers,-9.5,-11.5,79,63,home,0,-1.26,-18
+2024-03-16,San Antonio Spurs,Philadelphia 76ers,RLM,betrivers,-9.5,-10.0,77,57,home,1,0.44,6
+2024-03-17,Minnesota Timberwolves,Brooklyn Nets,MODERATE_SHARP,betmgm,1.5,3.0,67,85,away,1,1.04,-4
+2024-03-17,Minnesota Timberwolves,Atlanta Hawks,STRONG_SHARP,betrivers,7.0,5.0,57,36,home,0,0.31,-10
+2024-03-17,New York Knicks,Brooklyn Nets,STEAM,caesars,0.5,2.5,55,80,away,1,0.72,-24
+2024-03-18,Sacramento Kings,Toronto Raptors,STEAM,betrivers,-7.0,-5.0,80,85,away,1,2.1,-18
+2024-03-18,Toronto Raptors,Minnesota Timberwolves,MODERATE_SHARP,draftkings,-10.5,-12.0,67,40,home,1,0.46,7
+2024-03-18,Phoenix Suns,Utah Jazz,STEAM,fanduel,1.5,0.5,62,33,home,0,-1.08,-19
+2024-03-19,Toronto Raptors,Portland Trail Blazers,RLM,betrivers,6.0,5.0,57,39,home,1,1.68,16
+2024-03-19,Houston Rockets,Indiana Pacers,MODERATE_SHARP,betrivers,9.0,8.5,74,62,home,0,-0.46,-20
+2024-03-20,Philadelphia 76ers,New Orleans Pelicans,MODERATE_SHARP,pointsbetus,6.5,8.5,68,83,away,1,0.77,-8
+2024-03-20,Philadelphia 76ers,Phoenix Suns,RLM,betmgm,0.0,-2.0,65,40,home,1,0.98,10
+2024-03-20,Miami Heat,Minnesota Timberwolves,STRONG_SHARP,fanduel,9.0,7.0,59,32,home,1,1.69,21
+2024-03-21,Phoenix Suns,Brooklyn Nets,STRONG_SHARP,pointsbetus,8.5,6.5,73,51,home,0,-1.42,-9
+2024-03-21,Minnesota Timberwolves,Utah Jazz,RLM,betrivers,-7.0,-5.5,79,85,away,0,-0.43,17
+2024-03-22,Los Angeles Clippers,Indiana Pacers,STRONG_SHARP,betrivers,-4.0,-6.0,59,35,home,1,1.38,19
+2024-03-22,Orlando Magic,Toronto Raptors,MODERATE_SHARP,betrivers,11.5,14.0,56,73,away,0,-0.89,8
+2024-03-23,Orlando Magic,Dallas Mavericks,STEAM,caesars,3.5,6.0,56,85,away,1,1.64,-17
+2024-03-23,Oklahoma City Thunder,San Antonio Spurs,STEAM,betrivers,-3.5,-5.0,67,46,home,0,-1.32,-9
+2024-03-24,Washington Wizards,Denver Nuggets,RLM,betmgm,-0.5,1.5,74,84,away,1,0.56,-6
+2024-03-24,Denver Nuggets,Brooklyn Nets,STEAM,fanduel,-7.0,-8.0,74,61,home,0,-0.74,-4
+2024-03-24,Miami Heat,Orlando Magic,RLM,caesars,-5.0,-7.0,68,58,home,1,0.54,19
+2024-03-25,Chicago Bulls,Oklahoma City Thunder,STRONG_SHARP,pointsbetus,-7.0,-8.0,60,34,home,0,-0.2,-1
+2024-03-25,Utah Jazz,Phoenix Suns,STEAM,draftkings,-5.0,-3.5,70,85,away,1,1.88,-20
+2024-03-26,Sacramento Kings,New Orleans Pelicans,MODERATE_SHARP,pointsbetus,9.5,10.5,76,85,away,0,-1.34,13
+2024-03-26,Los Angeles Clippers,Chicago Bulls,STRONG_SHARP,draftkings,-5.5,-3.5,74,85,away,1,2.01,-20
+2024-03-27,Utah Jazz,Sacramento Kings,STRONG_SHARP,draftkings,3.5,1.0,72,62,home,0,-0.01,-17
+2024-03-27,Los Angeles Lakers,Indiana Pacers,STRONG_SHARP,betrivers,5.0,6.0,80,85,away,0,-0.15,24
+2024-03-28,Los Angeles Lakers,Chicago Bulls,STEAM,caesars,-4.5,-5.5,72,49,home,1,0.31,24
+2024-03-28,Sacramento Kings,Atlanta Hawks,STRONG_SHARP,pointsbetus,-11.5,-9.5,77,85,away,1,0.5,-14
+2024-03-29,Detroit Pistons,Toronto Raptors,RLM,pointsbetus,0.0,2.5,67,83,away,1,1.79,-16
+2024-03-29,Cleveland Cavaliers,Indiana Pacers,RLM,betmgm,-2.0,0.0,67,81,away,0,0.22,15
+2024-03-29,Sacramento Kings,Philadelphia 76ers,MODERATE_SHARP,draftkings,-5.0,-3.0,80,85,away,0,-1.38,13
+2024-03-30,Sacramento Kings,Brooklyn Nets,MODERATE_SHARP,caesars,7.5,8.0,63,80,away,1,1.46,-24
+2024-03-30,Los Angeles Clippers,Washington Wizards,RLM,pointsbetus,9.0,11.0,74,85,away,0,-0.03,15
+2024-03-31,Dallas Mavericks,Toronto Raptors,STEAM,fanduel,-10.5,-12.0,76,65,home,1,1.54,6
+2024-03-31,Brooklyn Nets,Detroit Pistons,RLM,betmgm,9.5,11.0,61,85,away,1,1.64,-3
+2024-04-01,Phoenix Suns,San Antonio Spurs,STEAM,betmgm,-3.0,-4.5,61,37,home,0,-0.9,-14
+2024-04-01,Milwaukee Bucks,Charlotte Hornets,STRONG_SHARP,pointsbetus,-2.5,0.0,80,85,away,0,0.37,19
+2024-04-01,Detroit Pistons,Philadelphia 76ers,RLM,caesars,6.5,8.5,79,85,away,0,-0.44,19
+2024-04-02,Miami Heat,Charlotte Hornets,STEAM,draftkings,0.5,-1.5,62,42,home,1,0.97,18
+2024-04-02,Atlanta Hawks,Philadelphia 76ers,STEAM,fanduel,-2.5,-4.0,78,58,home,1,2.07,16
+2024-04-03,Indiana Pacers,Dallas Mavericks,STEAM,fanduel,10.0,8.5,61,44,home,0,-1.02,-7
+2024-04-03,San Antonio Spurs,Denver Nuggets,STEAM,fanduel,-8.5,-11.0,76,51,home,0,-0.25,-2
+2024-04-03,Toronto Raptors,Miami Heat,STEAM,pointsbetus,-1.5,1.0,73,85,away,1,2.17,-17
+2024-04-04,Los Angeles Clippers,Denver Nuggets,MODERATE_SHARP,draftkings,5.0,6.5,72,83,away,1,1.05,-22
+2024-04-04,Portland Trail Blazers,Cleveland Cavaliers,RLM,draftkings,10.5,11.5,55,65,away,0,-1.27,12
+2024-04-04,New York Knicks,Toronto Raptors,STEAM,fanduel,6.0,7.0,70,85,away,1,0.65,-14
+2024-04-05,Los Angeles Lakers,Philadelphia 76ers,STEAM,betmgm,1.0,2.5,73,85,away,0,0.37,24
+2024-04-05,Detroit Pistons,Sacramento Kings,MODERATE_SHARP,pointsbetus,2.0,3.0,80,85,away,1,0.32,-14
+2024-04-06,Chicago Bulls,Utah Jazz,STEAM,caesars,-2.0,-0.5,73,84,away,1,1.61,-2
+2024-04-06,Dallas Mavericks,San Antonio Spurs,STEAM,caesars,8.5,7.0,65,47,home,1,1.36,9
+2024-04-06,Indiana Pacers,Atlanta Hawks,RLM,draftkings,-0.5,-2.0,75,45,home,1,2.16,10
+2024-04-07,Houston Rockets,Orlando Magic,RLM,betrivers,2.5,1.0,64,40,home,0,-1.11,-11
+2024-04-07,Los Angeles Lakers,Oklahoma City Thunder,RLM,draftkings,-9.0,-10.0,65,45,home,0,-0.11,-13
+2024-04-07,Detroit Pistons,Utah Jazz,RLM,betmgm,7.0,8.5,60,70,away,1,0.75,-9
+2024-04-08,Dallas Mavericks,Cleveland Cavaliers,RLM,draftkings,-8.5,-11.0,70,43,home,1,1.76,17
+2024-04-08,Portland Trail Blazers,Brooklyn Nets,STRONG_SHARP,betmgm,8.0,7.5,67,48,home,1,1.7,15
+2024-04-09,Chicago Bulls,Milwaukee Bucks,MODERATE_SHARP,draftkings,-10.5,-8.5,65,85,away,1,1.95,-9
+2024-04-09,Minnesota Timberwolves,Memphis Grizzlies,MODERATE_SHARP,betrivers,5.5,4.0,69,39,home,0,-0.5,-21
+2024-04-10,Washington Wizards,Indiana Pacers,RLM,pointsbetus,-4.5,-6.0,66,43,home,1,0.88,1
+2024-04-10,Milwaukee Bucks,San Antonio Spurs,MODERATE_SHARP,betmgm,-2.5,-1.0,77,85,away,0,-1.48,14
+2024-04-10,Sacramento Kings,Golden State Warriors,MODERATE_SHARP,draftkings,6.0,7.0,72,85,away,1,0.61,-24
+2024-04-11,San Antonio Spurs,Los Angeles Clippers,MODERATE_SHARP,betmgm,-9.0,-7.0,71,85,away,0,-0.85,24
+2024-04-11,Minnesota Timberwolves,Sacramento Kings,STEAM,caesars,-5.5,-6.5,64,51,home,0,-0.87,-20
+2024-04-11,Miami Heat,Dallas Mavericks,STEAM,draftkings,-7.0,-9.5,55,40,home,0,-1.21,-15
+2024-04-12,Denver Nuggets,Brooklyn Nets,MODERATE_SHARP,draftkings,4.0,3.0,64,39,home,0,0.32,-11
+2024-04-12,Brooklyn Nets,San Antonio Spurs,MODERATE_SHARP,draftkings,-3.0,-2.5,70,85,away,1,1.9,-13
+2024-04-13,Charlotte Hornets,Portland Trail Blazers,MODERATE_SHARP,caesars,2.5,0.5,56,40,home,1,1.76,17
+2024-04-13,Orlando Magic,Dallas Mavericks,RLM,caesars,10.0,12.5,60,85,away,0,-0.24,4
+2024-04-14,Miami Heat,Oklahoma City Thunder,STEAM,fanduel,0.0,-2.0,61,48,home,1,1.12,1
+2024-04-14,Cleveland Cavaliers,Sacramento Kings,STEAM,pointsbetus,-8.0,-6.0,55,66,away,0,0.08,5
+2024-04-14,Indiana Pacers,Portland Trail Blazers,STRONG_SHARP,fanduel,-6.5,-6.0,74,85,away,0,-0.06,2
+2023-11-04,Philadelphia 76ers,Minnesota Timberwolves,STRONG_SHARP,fanduel,4.0,3.0,72,42,home,0,-0.49,-7
+2023-11-04,Atlanta Hawks,Philadelphia 76ers,RLM,betmgm,11.5,10.5,56,31,home,0,-0.25,-16
+2023-11-05,New Orleans Pelicans,Cleveland Cavaliers,STEAM,betmgm,11.5,12.5,74,85,away,1,1.31,-15
+2023-11-05,Golden State Warriors,San Antonio Spurs,STEAM,pointsbetus,0.0,0.5,75,85,away,1,0.65,-1
+2023-11-06,Portland Trail Blazers,New York Knicks,MODERATE_SHARP,betmgm,11.5,9.5,72,50,home,1,1.6,25
+2023-11-06,Minnesota Timberwolves,Chicago Bulls,STEAM,betmgm,1.5,2.0,71,83,away,1,2.08,-6
+2023-11-06,Toronto Raptors,Boston Celtics,MODERATE_SHARP,draftkings,4.0,3.5,73,43,home,0,-0.29,-23
+2023-11-07,Boston Celtics,Indiana Pacers,MODERATE_SHARP,pointsbetus,11.0,10.5,61,31,home,1,1.99,3
+2023-11-07,Memphis Grizzlies,Sacramento Kings,STRONG_SHARP,betmgm,6.0,8.0,80,85,away,0,-1.41,3
+2023-11-07,San Antonio Spurs,Golden State Warriors,STRONG_SHARP,fanduel,5.0,4.5,62,35,home,1,0.67,22
+2023-11-08,New Orleans Pelicans,Oklahoma City Thunder,MODERATE_SHARP,pointsbetus,6.0,8.0,79,85,away,0,0.12,14
+2023-11-08,Utah Jazz,Charlotte Hornets,MODERATE_SHARP,fanduel,6.0,7.5,76,85,away,1,1.44,-12
+2023-11-09,Minnesota Timberwolves,Houston Rockets,STEAM,caesars,8.5,10.5,65,85,away,1,1.34,-13
+2023-11-09,Portland Trail Blazers,Minnesota Timberwolves,STEAM,betmgm,2.5,5.0,55,66,away,0,-0.31,10
+2023-11-09,Atlanta Hawks,Golden State Warriors,MODERATE_SHARP,fanduel,-1.5,-3.5,77,59,home,0,-0.19,-19
+2023-11-10,Charlotte Hornets,Boston Celtics,RLM,betmgm,-7.0,-8.0,73,56,home,1,1.84,3
+2023-11-10,New Orleans Pelicans,Los Angeles Clippers,MODERATE_SHARP,betrivers,-9.5,-7.5,60,85,away,0,-0.17,4
+2023-11-11,Boston Celtics,Phoenix Suns,RLM,draftkings,-10.0,-9.0,68,85,away,0,0.27,24
+2023-11-11,Oklahoma City Thunder,Toronto Raptors,STRONG_SHARP,betrivers,8.5,9.0,71,82,away,1,1.37,-11
+2023-11-11,Milwaukee Bucks,Philadelphia 76ers,MODERATE_SHARP,fanduel,-10.0,-7.5,79,85,away,0,-0.51,13
+2023-11-12,Chicago Bulls,Houston Rockets,STRONG_SHARP,caesars,6.5,5.0,63,51,home,1,1.13,23
+2023-11-12,Chicago Bulls,Portland Trail Blazers,MODERATE_SHARP,caesars,6.0,4.5,75,47,home,1,1.47,24
+2023-11-13,Denver Nuggets,Brooklyn Nets,STEAM,caesars,-1.5,-2.0,68,45,home,1,0.66,12
+2023-11-13,New York Knicks,Oklahoma City Thunder,STRONG_SHARP,betmgm,-6.5,-5.0,80,85,away,0,0.63,8
+2023-11-14,Orlando Magic,Indiana Pacers,MODERATE_SHARP,betrivers,-9.0,-11.0,62,33,home,0,0.39,-1
+2023-11-14,Houston Rockets,Philadelphia 76ers,STRONG_SHARP,betmgm,2.5,3.0,61,85,away,1,1.34,-25
+2023-11-15,Minnesota Timberwolves,Miami Heat,MODERATE_SHARP,betrivers,10.5,9.0,76,50,home,1,0.62,10
+2023-11-15,Dallas Mavericks,Sacramento Kings,STEAM,draftkings,3.0,2.5,76,58,home,0,-0.67,-4
+2023-11-15,Atlanta Hawks,Golden State Warriors,RLM,fanduel,0.5,-2.0,70,41,home,1,0.65,17
+2023-11-16,Minnesota Timberwolves,Washington Wizards,STRONG_SHARP,draftkings,-4.0,-3.0,67,82,away,1,1.6,-12
+2023-11-16,Oklahoma City Thunder,Golden State Warriors,MODERATE_SHARP,pointsbetus,-3.0,-5.0,67,57,home,0,-0.98,-11
+2023-11-16,Utah Jazz,Los Angeles Clippers,MODERATE_SHARP,draftkings,11.5,13.0,76,85,away,0,-0.54,19
+2023-11-17,Los Angeles Lakers,Golden State Warriors,STEAM,caesars,5.5,4.5,59,31,home,1,1.82,5
+2023-11-17,Golden State Warriors,Philadelphia 76ers,MODERATE_SHARP,caesars,-7.0,-8.0,72,45,home,0,-0.77,-5
+2023-11-18,Portland Trail Blazers,Houston Rockets,RLM,caesars,-2.0,0.0,75,85,away,1,0.66,-5
+2023-11-18,Cleveland Cavaliers,Atlanta Hawks,STEAM,pointsbetus,6.5,5.0,62,52,home,1,1.61,16
+2023-11-19,Milwaukee Bucks,Toronto Raptors,RLM,betrivers,9.0,10.0,67,85,away,1,0.61,-8
+2023-11-19,Boston Celtics,Los Angeles Lakers,STRONG_SHARP,betmgm,1.5,-0.5,61,45,home,1,2.06,15
+2023-11-20,Philadelphia 76ers,Houston Rockets,RLM,fanduel,2.0,4.0,74,85,away,0,0.66,19
+2023-11-20,New York Knicks,Minnesota Timberwolves,STRONG_SHARP,pointsbetus,-8.5,-7.0,56,73,away,1,1.05,-24
+2023-11-20,Boston Celtics,Minnesota Timberwolves,RLM,pointsbetus,8.5,7.5,69,47,home,0,-0.84,-6
+2023-11-21,Golden State Warriors,New York Knicks,STRONG_SHARP,betrivers,5.0,3.5,75,51,home,1,1.25,6
+2023-11-21,Portland Trail Blazers,New Orleans Pelicans,MODERATE_SHARP,caesars,1.5,3.0,60,84,away,0,-1.04,15
+2023-11-21,Brooklyn Nets,Detroit Pistons,STEAM,betrivers,9.0,7.0,58,46,home,1,1.15,12
+2023-11-22,Milwaukee Bucks,Philadelphia 76ers,RLM,betrivers,4.5,3.0,67,56,home,0,-0.2,-22
+2023-11-22,Toronto Raptors,Chicago Bulls,MODERATE_SHARP,fanduel,-6.0,-7.5,64,40,home,1,0.64,5
+2023-11-23,Atlanta Hawks,New York Knicks,STEAM,draftkings,3.0,5.0,72,82,away,0,-1.0,22
+2023-11-23,Miami Heat,Memphis Grizzlies,RLM,caesars,-9.0,-10.0,72,54,home,0,0.4,-2
+2023-11-24,Chicago Bulls,Boston Celtics,STEAM,draftkings,-7.0,-9.0,74,55,home,1,0.47,4
+2023-11-24,Los Angeles Lakers,Cleveland Cavaliers,MODERATE_SHARP,betrivers,-2.5,-5.0,78,50,home,1,0.37,25
+2023-11-25,Houston Rockets,Indiana Pacers,RLM,draftkings,2.0,1.0,59,46,home,0,-0.29,-17
+2023-11-25,Dallas Mavericks,Philadelphia 76ers,MODERATE_SHARP,pointsbetus,-10.0,-11.5,75,49,home,0,0.08,-23
+2023-11-25,Golden State Warriors,Los Angeles Lakers,STEAM,betmgm,5.0,7.5,74,85,away,1,1.69,-16
+2023-11-26,Sacramento Kings,Cleveland Cavaliers,MODERATE_SHARP,betrivers,-2.5,-3.0,55,31,home,0,0.45,-20
+2023-11-26,Los Angeles Lakers,Boston Celtics,STEAM,betmgm,6.0,5.5,61,42,home,1,0.43,10
+2023-11-26,Milwaukee Bucks,Minnesota Timberwolves,STEAM,draftkings,-8.0,-7.0,78,85,away,0,-1.1,11
+2023-11-27,Washington Wizards,Orlando Magic,RLM,caesars,-10.5,-12.0,75,51,home,0,-0.73,-14
+2023-11-27,Washington Wizards,Phoenix Suns,STRONG_SHARP,pointsbetus,-2.0,-0.5,55,71,away,0,0.61,12
+2023-11-27,Brooklyn Nets,Chicago Bulls,STEAM,draftkings,-1.0,1.0,60,85,away,0,-1.23,25
+2023-11-28,Philadelphia 76ers,Toronto Raptors,STEAM,betrivers,-10.5,-9.0,70,85,away,1,1.88,-10
+2023-11-28,Dallas Mavericks,Milwaukee Bucks,STEAM,fanduel,-8.0,-6.0,79,85,away,0,-1.44,16
+2023-11-28,Utah Jazz,Milwaukee Bucks,MODERATE_SHARP,fanduel,-1.0,1.0,71,85,away,0,0.51,17
+2023-11-29,Dallas Mavericks,Phoenix Suns,STRONG_SHARP,caesars,0.5,0.0,56,27,home,0,0.55,-4
+2023-11-29,Milwaukee Bucks,Portland Trail Blazers,STEAM,draftkings,6.5,8.5,61,81,away,1,0.84,-18
+2023-11-30,Portland Trail Blazers,Memphis Grizzlies,STRONG_SHARP,betmgm,-7.0,-8.0,55,26,home,1,0.49,18
